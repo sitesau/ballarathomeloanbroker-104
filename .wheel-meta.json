@@ -1,0 +1,22 @@
+{
+  "wheel_id": 117,
+  "slug": "ballarathomeloanbroker-104",
+  "project": "refinancing-ballarat-how-to-choose-b-104",
+  "parent_t1_ref": "ballarathomeloanbroker-002",
+  "node_role": "feeder",
+  "money_target": "ballarathomeloanbroker.com.au",
+  "primary_kw": "refinancing ballarat how to choose",
+  "intended_url": "https://aumedia.neocities.org/refinancing-ballarat-how-to-choose-b-104/index.html",
+  "links": [
+    {
+      "target_url": "https://refinancing-ballarat-b-150.s3.ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "refinancing ballarat",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://refinancing-ballarat-b-150.s3.ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "refinancing ballarat",
+      "rel": "follow"
+    }
+  ]
+}
